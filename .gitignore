@@ -6,6 +6,9 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
+*.pyd
+*.pyc
 
 # C extensions
 *.so
@@ -54,6 +57,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+
 
 # Translations
 *.mo
@@ -132,6 +136,11 @@ ENV/
 env.bak/
 venv.bak/
 
+# conda
+miniconda3/
+anaconda3/
+*.conda
+
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -175,8 +184,60 @@ pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
 
-*.pyc
-data/
+
+
 *.sh
 *.exe
 *.dmg
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# data
+data/
+!data/.gitkeep
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.h5
+*.hdf5
+*.npz
+
+# model
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.pb
+model/
+models/
+checkpoints/
+weights/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter
+.jupyter/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 环境变量（含密钥，绝对不能泄露）
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+logs/
